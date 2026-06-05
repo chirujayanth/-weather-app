@@ -41,3 +41,7 @@ The temperature in Mysore is 28°C, the humidity is 75% with clear sky.
 This project uses the OpenWeatherMap API to fetch real-time weather information.
 
 Website: https://openweathermap.org/
+
+--> Author
+Chiru Jayanth
+GitHub: https://github.com/chirujayanth 
